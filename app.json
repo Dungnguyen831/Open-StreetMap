@@ -7,7 +7,7 @@
     "icon": "./assets/images/icon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +19,13 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.DungNguyen.MyApp",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyD3cxHae_aUsE8Ze6BdIKhZ3K8vRhl96uQ"
+        }
+      }
     },
     "web": {
       "output": "static",
